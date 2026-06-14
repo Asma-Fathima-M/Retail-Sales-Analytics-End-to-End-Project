@@ -165,8 +165,8 @@ ASMA FATHIMA M
 
 Aspiring Data Analyst
 
-LinkedIn: []
+LinkedIn: [https://www.linkedin.com/in/asma-fathima-m-a86786330/]
 
-GitHub: [Add Your GitHub Profile Link]
+GitHub: [https://github.com/Asma-Fathima-M]
 
 ---
